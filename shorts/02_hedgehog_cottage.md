@@ -4,7 +4,7 @@
 **Voice:** calm, warm, slightly playful
 
 **Style tag (add to the end of every image prompt):**
-> cozy 3D cartoon render, soft clay-like textures, rounded shapes, warm storybook lighting, soft shadows, three-quarter top-down diorama view, vertical 9:16, highly detailed, cute and wholesome
+> flat 2D cartoon illustration with clean dark outlines, soft cel-shading, muted cozy colors (sage green, warm wood, terracotta, cream), three-quarter top-down view, the whole scene sits on a round floating island of grass and earth like a diorama, vertical 9:16, highly detailed, wholesome
 
 **Hedgehog (keep identical in every prompt):**
 > a tiny baby hedgehog with soft light-brown spines, a cream-colored fluffy face and belly, big shiny black eyes, a little black button nose, and tiny pink paws

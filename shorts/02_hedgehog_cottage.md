@@ -1,4 +1,4 @@
-# Short #1: The Hedgehog Cottage (9:16)
+# Short #2: The Hedgehog Cottage (9:16)
 
 **Length:** ~45 seconds · 13 beats · ~120 words
 **Voice:** calm, warm, slightly playful

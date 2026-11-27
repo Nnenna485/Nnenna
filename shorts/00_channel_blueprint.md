@@ -61,13 +61,14 @@
 ---
 
 ## Episode ideas
-1. Baby hedgehog found in the cold → **tiny cottage** ✅ (script: `01_hedgehog_cottage.md`)
-2. Axolotl in a tiny bowl → **underwater castle tank**
-3. Rescued baby owl → **treehouse lighthouse**
-4. Tortoise in a glass tank → **garden villa**
-5. Sugar glider in a small cage → **treetop café**
-6. Bunny in a hutch → **countryside farmhouse**
-7. Orphaned baby otter (rescue center) → **riverside cabin**
-8. Hamster in a tiny cage → **bakery with tunnels**
-9. Guinea pigs (always in pairs!) → **double cottage**
-10. Bearded dragon → **desert temple** with a basking lamp
+1. Koi stuck in a tiny bowl → **Japanese garden pond with a tiny tea house** ✅ (script: `01_koi_tea_house_pond.md`)
+2. Baby hedgehog found in the cold → **tiny cottage** ✅ (script: `02_hedgehog_cottage.md`)
+3. Axolotl in a tiny bowl → **underwater castle tank**
+4. Rescued baby owl → **treehouse lighthouse**
+5. Tortoise in a glass tank → **garden villa**
+6. Sugar glider in a small cage → **treetop café**
+7. Bunny in a hutch → **countryside farmhouse**
+8. Orphaned baby otter (rescue center) → **riverside cabin**
+9. Hamster in a tiny cage → **bakery with tunnels**
+10. Guinea pigs (always in pairs!) → **double cottage**
+11. Bearded dragon → **desert temple** with a basking lamp

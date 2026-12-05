@@ -77,7 +77,7 @@
 
 ## Episode ideas
 1. Koi stuck in a tiny bowl → **Japanese garden pond with a tiny tea house** ✅ (script: `01_koi_tea_house_pond.md`)
-2. Baby hedgehog found in the cold → **tiny cottage** ✅ (script: `02_hedgehog_cottage.md`)
+2. Hedgehog looking for a winter home → **tiny winter cottage** ✅ "NEVER give a hedgehog milk" (script: `02_hedgehog_cottage.md`)
 3. Axolotl in a tiny bowl → **underwater castle tank**
 4. Rescued baby owl → **treehouse lighthouse**
 5. Tortoise in a glass tank → **garden villa**

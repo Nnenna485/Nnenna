@@ -78,7 +78,7 @@
 ## Episode ideas
 1. Koi stuck in a tiny bowl → **Japanese garden pond with a tiny tea house** ✅ (script: `01_koi_tea_house_pond.md`)
 2. Hedgehog looking for a winter home → **tiny winter cottage** ✅ "NEVER give a hedgehog milk" (script: `02_hedgehog_cottage.md`)
-3. Axolotl in a tiny bowl → **underwater castle tank**
+3. Axolotl needs a new tank → **underwater castle tank** ✅ "NEVER put gravel in an axolotl tank" (script: `03_axolotl_castle_tank.md`)
 4. Rescued baby owl → **treehouse lighthouse**
 5. Tortoise in a glass tank → **garden villa**
 6. Sugar glider in a small cage → **treetop café**

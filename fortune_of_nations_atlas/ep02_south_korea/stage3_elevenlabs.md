@@ -64,7 +64,7 @@ Seoul changed hands four times.
 American, Chinese and United Nations armies fought across almost every valley.
 When an armistice was signed in July nineteen fifty-three, the front line was almost exactly where it started.
 No peace treaty has ever been signed.
-The new border became the DMZ, a strip about four kilometres wide and one of the most heavily armed places on Earth.
+The new border became the D.M.Z., a strip about four kilometres wide and one of the most heavily armed places on Earth.
 By most estimates, around three million people died, most of them civilians.
 Millions more were separated from their families, many of them forever.
 The South was in ruins.
@@ -117,7 +117,7 @@ In return, they had to hit export targets.
 Meet them, and the money kept coming.
 Miss them, and it stopped.
 Those companies became the giants we know today.
-Samsung. Hyundai. LG.
+Samsung. Hyundai. L.G.
 Koreans call them the chaebol.
 And where did the money for all this come from?
 Part of it, strangely, came from Japan.

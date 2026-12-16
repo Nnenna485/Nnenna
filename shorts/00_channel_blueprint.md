@@ -80,7 +80,7 @@
 2. Hedgehog looking for a winter home → **tiny winter cottage** ✅ "NEVER give a hedgehog milk" (script: `02_hedgehog_cottage.md`)
 3. Axolotl needs a new tank → **underwater castle tank** ✅ "NEVER put gravel in an axolotl tank" (script: `03_axolotl_castle_tank.md`)
 4. Rescued baby owl → **treehouse lighthouse**
-5. Tortoise in a glass tank → **garden villa**
+5. Tortoise in a glass tank → **garden villa** ✅ "NEVER keep a tortoise in a glass tank" (script: `04_tortoise_garden_villa.md`)
 6. Sugar glider in a small cage → **treetop café**
 7. Bunny in a hutch → **countryside farmhouse**
 8. Orphaned baby otter (rescue center) → **riverside cabin**
